@@ -1,0 +1,16 @@
+{
+	"name": "suhrud-adf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "59104347-ac23-452e-b576-8763773cba2e",
+		"tenantId": "5e06e395-c3d6-47c9-94e4-3dbee48e41e7"
+	}
+}
