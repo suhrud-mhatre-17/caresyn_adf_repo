@@ -1,10 +1,6 @@
 {
 	"name": "ds_source",
 	"properties": {
-		"linkedServiceName": {
-			"referenceName": "ls_source_http",
-			"type": "LinkedServiceReference"
-		},
 		"parameters": {
 			"filename": {
 				"type": "string"
