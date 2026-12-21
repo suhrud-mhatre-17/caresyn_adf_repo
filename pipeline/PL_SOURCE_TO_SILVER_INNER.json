@@ -187,11 +187,11 @@
 							"type": "Expression"
 						},
 						"load_type": {
-							"value": "@activity('read table details').output.load_type",
+							"value": "@activity('read table details').output.firstRow.load_type",
 							"type": "Expression"
 						},
 						"merge_key": {
-							"value": "@coalesce(activity('read table details').output.merge_key,'')",
+							"value": "@coalesce(activity('read table details').output.firstRow.merge_keys,'')",
 							"type": "Expression"
 						}
 					}
